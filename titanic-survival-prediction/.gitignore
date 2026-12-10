@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated files (recreated by running the scripts)
+models/*.pkl
+predictions/*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

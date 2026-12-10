@@ -1,0 +1,7 @@
+PassengerId,Name,Pclass,Sex,Age,SibSp,Parch,Fare,Embarked
+1001,"Test, Miss. Anna",1,female,28,0,0,85.50,C
+1002,"Test, Mr. Raj",3,male,35,0,0,7.75,S
+1003,"Test, Master. Leo",2,male,6,1,2,26.00,S
+1004,"Test, Mrs. Sara",1,female,,1,0,120.00,
+1005,"Test, Mr. John",3,male,,0,0,,Q
+1006,"Test, Mrs. Maya",2,female,45,1,1,30.00,S
