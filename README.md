@@ -141,6 +141,3 @@ Strongest effects found by the model: being female and travelling first class in
 
 Python, pandas, NumPy, scikit-learn, joblib, pytest
 
-## Author
-
-**Shreya Dongare**
