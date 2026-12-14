@@ -129,7 +129,7 @@ Strongest effects found by the model: being female and travelling first class in
 
 ## Limitations
 
-- The model only learns from 891 passengers and 7 columns, so it is a simple baseline, not a precise predictor.
+- The model only learns from 880 passengers and 7 columns, so it is a simple baseline, not a precise predictor.
 - Recall (0.667) is lower than precision: the model misses about a third of the real survivors.
 - Predictions describe patterns in the 1912 data and should not be used for real-world decisions.
 
